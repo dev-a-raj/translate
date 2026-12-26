@@ -1,14 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Project</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <h1>My Project</h1>
-  <p>Edit me, then press Run.</p>
-  <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MiniTranslator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="lucide.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <i data-lucide="info"></i>
+      <h2>MiniTranslator</h2>
+    </header>
+    <div class="t-to" style="margin-top:100px">
+      Translate to
+      <select id="lang">
+        <option value="hi">Hindi</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+    <button onclick="trans()"><i data-lucide="translator"></i>Translate</button>
+    <textarea id="in">Translate Me</textarea>
+    <textarea disabled="disabled" id="res"></textarea>
+    <script src="script.js"></script>
+  </body>
 </html>
