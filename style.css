@@ -1,0 +1,10 @@
+body{
+  margin:0;
+  padding:24px;
+  font-family:system-ui,sans-serif;
+  min-height:100vh;
+  box-sizing:border-box;
+  background:linear-gradient(135deg,#0C1A47,#173FBF) fixed;
+  color:#fff;
+}
+h1{color:#fff}
