@@ -60,6 +60,10 @@ button{
   width: 90%;
   border-radius: 20px;
   outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px
 }
 .t-to{
   background: #1f1f1f;
